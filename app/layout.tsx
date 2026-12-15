@@ -84,7 +84,7 @@ export default function RootLayout({
         {/* LeadMino CRM Lead Capture Script */}
         <Script
           async
-          src="https://app.leadmino.com/public/capture/IEhTyUTKP4AlNmcl.js"
+          src="https://app.leadmino.com/public/capture/80df9QXiI4IdADBj.js"
           strategy="afterInteractive"
         />
       </body>

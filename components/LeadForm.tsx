@@ -89,7 +89,7 @@ export default function LeadForm({
       <form
         id="lead-capture-form"
         method="post"
-        action="https://app.leadmino.com/public/forms/IEhTyUTKP4AlNmcl"
+        action="https://app.leadmino.com/public/forms/80df9QXiI4IdADBj"
         onSubmit={() => setIsSubmitting(true)}
         className="space-y-4 lead-capture-form"
       >

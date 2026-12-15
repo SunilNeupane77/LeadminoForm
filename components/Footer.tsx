@@ -143,7 +143,7 @@ export default function Footer() {
 
             <form
               method="post"
-              action="https://app.leadmino.com/public/forms/IEhTyUTKP4AlNmcl"
+              action="https://app.leadmino.com/public/forms/80df9QXiI4IdADBj"
               className="space-y-2"
             >
               <input type="hidden" name="name" value="Executive Briefing Subscriber" />
